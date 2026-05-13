@@ -1,0 +1,15 @@
+[*] Genetic Algorithm
+
+[I] — An individual
+[DNA] — An individual's DNA (mutable properties to adjust in progression towards fitness)
+[P] — A population of individuals
+[E] — An environment for [P]
+	
+[1] — [G]: a [P] generation
+[~] — Evolve [P]
+	[2] — /Simulate[ [G] ]
+	[3] — /Mutate[ [G] ]
+	[4] — /SelectFittest[ [G] ]
+	[5] — Satisfied with [4] ?
+		[+] — [>] [G]
+		[-] — [G] = /PrepareNextGeneration[ [4] ]
